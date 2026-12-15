@@ -1,0 +1,20 @@
+KYC fraud prevention needs more than collecting documents—it needs consistent checks and a complete audit trail.
+
+For this practice case, I built an explainable Python risk-triage prototype for a 12-branch gold-loan and small-business finance company.
+
+The prototype flags unusual patterns such as:
+• Reused document fingerprints
+• Incomplete KYC checklists
+• Unusual loan amounts
+• Poor scan quality
+• Repeated device activity and manual overrides
+
+Each alert explains why it was raised and routes the case for human review. It does not automatically reject a customer or declare fraud.
+
+I used synthetic data only and documented privacy, data-residency, audit and regulatory validation requirements.
+
+Learning takeaway: responsible analytics should make risk signals explainable, reviewable and auditable.
+
+Thanks, Training Trains, for this practical case study.
+
+#DataAnalytics #FraudDetection #KYC #Python #FinTech #RiskAnalytics #TrainingTrains
